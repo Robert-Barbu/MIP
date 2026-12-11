@@ -5,5 +5,9 @@ public enum Stare {
     IMBARCARE,
     INTARZIERE,
     DECOLAT,
-    ANULAT
+    ANULAT;
+
+    public boolean allowsOperations() {
+        return this != DECOLAT && this != ANULAT;
+    }
 }

@@ -26,4 +26,14 @@ public class AirportTaxService {
         };
 
     }
+
+    public PriorityLevel calculatePriority(Flight flight, BoardingPass ticket) {
+        return switch (flight) {
+            case ComercialFlight c when ticket.priority() || ticket.assistance()
+                    || ticket.clasa() != Clasa.ECONOMY -> PriorityLevel.HIGH;
+            case ComercialFlight c -> PriorityLevel.STANDARD;
+            case CargoFlight cg -> PriorityLevel.STANDARD;
+            case EmergencyFlight u -> PriorityLevel.ABSOLUTE;
+        };
+    }
 }

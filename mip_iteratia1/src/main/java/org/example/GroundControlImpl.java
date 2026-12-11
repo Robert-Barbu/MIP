@@ -12,8 +12,11 @@ public class GroundControlImpl implements GroundContolAplication {
     }
     @Override
     public void addNewFlight(Flight flight) {
-        sharedData.addFlight(flight); // Modifică datele comune
-        System.out.println("[DISPECERAT] S-a adugat zborul: " + flight.getIdFlight());
+        if (sharedData.addFlight(flight)) {
+            System.out.println("[DISPECERAT] S-a adugat zborul: " + flight.getIdFlight());
+        } else {
+            System.out.println("[EROARE] Exista deja un zbor cu id-ul: " + flight.getIdFlight());
+        }
     }
 
 

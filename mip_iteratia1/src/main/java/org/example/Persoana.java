@@ -1,6 +1,8 @@
 package org.example;
 
-public record Persoana(long cnp,String nume,String prenume,String cetatenie) {
+import java.io.Serializable;
+
+public record Persoana(long cnp,String nume,String prenume,String cetatenie) implements Serializable {
     public Persoana{
         if (nume == null || nume.isBlank()) {
             throw new IllegalArgumentException("Numele nu poate fi vida!");
