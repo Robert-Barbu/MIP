@@ -5,10 +5,10 @@ import javafx.beans.property.ReadOnlyStringWrapper;
 import javafx.collections.ObservableList;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
-import org.example.CargoFlight;
-import org.example.ComercialFlight;
-import org.example.Flight;
-import org.example.Stare;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
+import org.example.enumClasses.Stare;
 
 public class FlightTable {
     public static TableView<Flight> create(ObservableList<Flight> flights) {

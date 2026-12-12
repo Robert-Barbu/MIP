@@ -3,7 +3,6 @@ package org.example.ui;
 import javafx.beans.binding.Bindings;
 import javafx.beans.binding.BooleanBinding;
 import javafx.collections.FXCollections;
-import javafx.collections.transformation.FilteredList;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -19,12 +18,14 @@ import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
-import org.example.CargoFlight;
-import org.example.ComercialFlight;
-import org.example.EmergencyFlight;
-import org.example.Flight;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+import org.example.flights.Flight;
 import org.example.FlightsData;
-import org.example.Stare;
+import org.example.GroundContolAplication;
+import org.example.GroundControlImpl;
+import org.example.enumClasses.Stare;
 import org.example.io.StorageService;
 import org.example.service.analytics.AirportAnalyticsService;
 import org.example.service.simulation.FlightSimulationEngine;
@@ -65,9 +66,9 @@ public class StaffConsoleWindow {
         this.storage = new StorageService(data);
         this.analytics = new AirportAnalyticsService(data);
 
-        FilteredList<Flight> filteredFlights = new FilteredList<>(data.getFlights());
-        this.filterBar = new FlightFilterBar(filteredFlights);
-        this.table = FlightTable.create(filteredFlights);
+        GroundContolAplication groundApp = new GroundControlImpl(data);
+        this.filterBar = new FlightFilterBar(data.getFlights(), groundApp::filterCriteria, true);
+        this.table = FlightTable.create(filterBar.getShownFlights());
     }
 
     public void show(Stage stage) {

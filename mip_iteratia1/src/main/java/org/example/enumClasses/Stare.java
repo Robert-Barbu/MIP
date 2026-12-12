@@ -1,4 +1,4 @@
-package org.example;
+package org.example.enumClasses;
 
 public enum Stare {
     PROGRAMAT,

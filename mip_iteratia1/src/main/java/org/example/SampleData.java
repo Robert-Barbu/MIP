@@ -1,5 +1,9 @@
 package org.example;
 
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+
 public class SampleData {
     public static void load(FlightsData data) {
         GroundContolAplication groundApp = new GroundControlImpl(data);

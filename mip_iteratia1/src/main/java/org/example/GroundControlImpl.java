@@ -1,6 +1,10 @@
 package org.example;
 
 
+import org.example.enumClasses.FlightType;
+import org.example.enumClasses.Stare;
+import org.example.flights.Flight;
+
 import java.util.List;
 import java.util.Scanner;
 import java.util.function.Predicate;
@@ -47,7 +51,7 @@ public class GroundControlImpl implements GroundContolAplication {
         sharedData.modifyFlightElements(id,change,option);
     }
     @Override
-    public List<Flight> filterCriteria(String destination, double Hour, Stare state) {
+    public List<Flight> filterCriteria(String destination, double Hour, Stare state, FlightType type) {
         Predicate<Flight> filter = f -> true;
         if(destination != null && !destination.isBlank()){
             filter=filter.and(f-> f.getDestination().equalsIgnoreCase(destination));
@@ -57,6 +61,9 @@ public class GroundControlImpl implements GroundContolAplication {
         }
         if(state!=null){
             filter=filter.and(f-> f.getState()==state);
+        }
+        if(type!=null){
+            filter=filter.and(f-> type.matches(f));
         }
         return sharedData.filterFlights(filter);
     };

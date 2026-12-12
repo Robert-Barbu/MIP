@@ -1,5 +1,11 @@
 package org.example;
 
+import org.example.enumClasses.Clasa;
+import org.example.enumClasses.Stare;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+import org.example.flights.Flight;
 import org.example.io.StorageService;
 import org.example.repository.CrudRepository;
 import org.example.repository.InMemoryRepository;
@@ -22,12 +28,12 @@ public class Main {
         PublicDisplayApplication publicApp = new PublicDisplayImpl(centralData);
 
         SampleData.load(centralData);
-        groundApp.showFlights(groundApp.filterCriteria("", 15.3, null));
+        groundApp.showFlights(groundApp.filterCriteria("", 15.3, null, null));
 
         Persoana marian = new Persoana(123443213, "Poescu", "Marian", "roman");
         publicApp.createTicket("ro125ro653", 23, 2, marian);
         publicApp.createTicket("ro12553", 23, 2, marian);
-        publicApp.showFlightsBoard(publicApp.filterCriteria("", 15.3, null));
+        publicApp.showFlightsBoard(publicApp.filterCriteria("", 15.3, null, null));
 
         demoDomainRules();
         demoFunctionalCatalog(centralData);

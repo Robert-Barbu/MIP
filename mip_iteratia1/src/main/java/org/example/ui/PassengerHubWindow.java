@@ -2,7 +2,6 @@ package org.example.ui;
 
 import javafx.beans.binding.Bindings;
 import javafx.collections.FXCollections;
-import javafx.collections.transformation.FilteredList;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -19,11 +18,13 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 import org.example.AirportTaxService;
 import org.example.BoardingPass;
-import org.example.Clasa;
-import org.example.ComercialFlight;
-import org.example.Flight;
+import org.example.enumClasses.Clasa;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
 import org.example.FlightsData;
 import org.example.Persoana;
+import org.example.PublicDisplayApplication;
+import org.example.PublicDisplayImpl;
 
 public class PassengerHubWindow {
     private final FlightsData data;
@@ -51,9 +52,9 @@ public class PassengerHubWindow {
 
     public PassengerHubWindow(FlightsData data) {
         this.data = data;
-        FilteredList<Flight> filteredFlights = new FilteredList<>(data.getFlights());
-        this.filterBar = new FlightFilterBar(filteredFlights);
-        this.table = FlightTable.create(filteredFlights);
+        PublicDisplayApplication publicApp = new PublicDisplayImpl(data);
+        this.filterBar = new FlightFilterBar(data.getFlights(), publicApp::filterCriteria, false);
+        this.table = FlightTable.create(filterBar.getShownFlights());
     }
 
     public void show(Stage stage) {

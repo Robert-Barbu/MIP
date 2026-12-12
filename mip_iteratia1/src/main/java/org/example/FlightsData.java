@@ -3,6 +3,9 @@ package org.example;
 import javafx.beans.Observable;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
+import org.example.enumClasses.Stare;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
 import org.example.repository.CrudRepository;
 import org.example.repository.InMemoryRepository;
 
@@ -14,7 +17,7 @@ import java.util.function.Predicate;
 
 public class FlightsData {
     private final ObservableList<Flight> m_flights = FXCollections.observableArrayList(
-            flight -> new Observable[]{flight.stateProperty(), flight.gateProperty()});
+            flight -> new Observable[]{flight.stateProperty(), flight.gateProperty(), flight.hourProperty()});
     private final List<BoardingPass> m_tickets = new ArrayList<>();
     private CrudRepository<Flight, String> flightRepository = new InMemoryRepository<>(Flight::getIdFlight);
     private CrudRepository<Persoana, Long> personRepository = new InMemoryRepository<>(Persoana::cnp);

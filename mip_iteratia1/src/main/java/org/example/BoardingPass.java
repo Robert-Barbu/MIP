@@ -1,5 +1,7 @@
 package org.example;
 
+import org.example.enumClasses.Clasa;
+
 import java.io.Serializable;
 
 public record BoardingPass(String idFlight, int seat, int pack, Persoana persoana,

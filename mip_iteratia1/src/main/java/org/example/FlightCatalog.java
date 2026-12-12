@@ -1,5 +1,11 @@
 package org.example;
 
+import org.example.enumClasses.Stare;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+import org.example.flights.Flight;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Consumer;
@@ -34,10 +40,6 @@ public class FlightCatalog {
 
     public static Predicate<Flight> destinationIs(String destination) {
         return f -> f.getDestination().equalsIgnoreCase(destination);
-    }
-
-    public static Predicate<Flight> destinationContains(String text) {
-        return f -> f.getDestination().toLowerCase().contains(text.toLowerCase());
     }
 
     public static Predicate<Flight> stateIs(Stare state) {

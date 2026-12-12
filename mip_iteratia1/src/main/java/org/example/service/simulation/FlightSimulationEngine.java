@@ -5,10 +5,10 @@ import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.SimpleBooleanProperty;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
-import org.example.ComercialFlight;
-import org.example.Flight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
 import org.example.FlightsData;
-import org.example.Stare;
+import org.example.enumClasses.Stare;
 
 import java.util.Random;
 import java.util.concurrent.Executors;

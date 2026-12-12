@@ -1,7 +1,7 @@
 package org.example.service;
 
 import org.example.BoardingPass;
-import org.example.Clasa;
+import org.example.enumClasses.Clasa;
 
 import java.util.Optional;
 import java.util.PriorityQueue;

@@ -1,6 +1,14 @@
 package org.example;
 
 
+import org.example.enumClasses.Clasa;
+import org.example.enumClasses.PriorityLevel;
+import org.example.enumClasses.Stare;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+import org.example.flights.Flight;
+
 public class AirportTaxService {
     public double calculateFee(Flight flight, BoardingPass ticket) {
         return switch (flight) {
