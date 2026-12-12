@@ -1,6 +1,5 @@
 package org.example;
 
-
 import org.example.enumClasses.Clasa;
 import org.example.enumClasses.PriorityLevel;
 import org.example.enumClasses.Stare;

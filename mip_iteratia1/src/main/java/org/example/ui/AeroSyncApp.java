@@ -1,10 +1,11 @@
 package org.example.ui;
 
-import javafx.application.Application;
-import javafx.stage.Stage;
 import org.example.FlightsData;
 import org.example.SampleData;
 import org.example.service.simulation.FlightSimulationEngine;
+
+import javafx.application.Application;
+import javafx.stage.Stage;
 
 public class AeroSyncApp extends Application {
     private FlightSimulationEngine engine;

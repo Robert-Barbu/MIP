@@ -1,5 +1,15 @@
 package org.example.ui;
 
+import org.example.AirportTaxService;
+import org.example.BoardingPass;
+import org.example.FlightsData;
+import org.example.Persoana;
+import org.example.PublicDisplayApplication;
+import org.example.PublicDisplayImpl;
+import org.example.enumClasses.Clasa;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
+
 import javafx.beans.binding.Bindings;
 import javafx.collections.FXCollections;
 import javafx.geometry.Insets;
@@ -16,15 +26,6 @@ import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
-import org.example.AirportTaxService;
-import org.example.BoardingPass;
-import org.example.enumClasses.Clasa;
-import org.example.flights.ComercialFlight;
-import org.example.flights.Flight;
-import org.example.FlightsData;
-import org.example.Persoana;
-import org.example.PublicDisplayApplication;
-import org.example.PublicDisplayImpl;
 
 public class PassengerHubWindow {
     private final FlightsData data;

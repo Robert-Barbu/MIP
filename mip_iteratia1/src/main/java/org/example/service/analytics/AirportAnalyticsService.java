@@ -1,8 +1,8 @@
 package org.example.service.analytics;
 
-import org.example.flights.ComercialFlight;
 import org.example.FlightsData;
 import org.example.enumClasses.Stare;
+import org.example.flights.ComercialFlight;
 
 import java.util.List;
 import java.util.Map;

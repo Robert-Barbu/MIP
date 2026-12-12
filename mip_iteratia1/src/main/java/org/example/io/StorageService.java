@@ -1,9 +1,9 @@
 package org.example.io;
 
 import org.example.BoardingPass;
+import org.example.FlightsData;
 import org.example.flights.ComercialFlight;
 import org.example.flights.Flight;
-import org.example.FlightsData;
 
 import java.io.BufferedWriter;
 import java.io.IOException;

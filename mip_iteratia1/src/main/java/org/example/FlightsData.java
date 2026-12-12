@@ -1,14 +1,14 @@
 package org.example;
 
-import javafx.beans.Observable;
-import javafx.collections.FXCollections;
-import javafx.collections.ObservableList;
 import org.example.enumClasses.Stare;
 import org.example.flights.ComercialFlight;
 import org.example.flights.Flight;
 import org.example.repository.CrudRepository;
 import org.example.repository.InMemoryRepository;
 
+import javafx.beans.Observable;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;

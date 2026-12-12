@@ -1,8 +1,9 @@
-package org.example;
+package org.example.flights;
+
+import org.example.Persoana;
 
 import javafx.beans.property.IntegerProperty;
 import javafx.beans.property.SimpleIntegerProperty;
-
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;

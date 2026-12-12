@@ -1,4 +1,5 @@
-package org.example;
+package org.example.flights;
+
 
 final public class CargoFlight extends Flight {
     private static final long serialVersionUID = 1L;

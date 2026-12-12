@@ -1,5 +1,6 @@
 package org.example.enumClasses;
 
+
 public enum Stare {
     PROGRAMAT,
     IMBARCARE,

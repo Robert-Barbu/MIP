@@ -1,5 +1,17 @@
 package org.example.ui;
 
+import org.example.FlightsData;
+import org.example.GroundContolAplication;
+import org.example.GroundControlImpl;
+import org.example.enumClasses.Stare;
+import org.example.flights.CargoFlight;
+import org.example.flights.ComercialFlight;
+import org.example.flights.EmergencyFlight;
+import org.example.flights.Flight;
+import org.example.io.StorageService;
+import org.example.service.analytics.AirportAnalyticsService;
+import org.example.service.simulation.FlightSimulationEngine;
+
 import javafx.beans.binding.Bindings;
 import javafx.beans.binding.BooleanBinding;
 import javafx.collections.FXCollections;
@@ -18,18 +30,6 @@ import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
-import org.example.flights.CargoFlight;
-import org.example.flights.ComercialFlight;
-import org.example.flights.EmergencyFlight;
-import org.example.flights.Flight;
-import org.example.FlightsData;
-import org.example.GroundContolAplication;
-import org.example.GroundControlImpl;
-import org.example.enumClasses.Stare;
-import org.example.io.StorageService;
-import org.example.service.analytics.AirportAnalyticsService;
-import org.example.service.simulation.FlightSimulationEngine;
-
 import java.io.IOException;
 import java.nio.file.Path;
 

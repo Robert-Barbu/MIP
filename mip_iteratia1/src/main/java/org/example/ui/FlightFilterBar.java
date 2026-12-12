@@ -1,5 +1,9 @@
 package org.example.ui;
 
+import org.example.enumClasses.FlightType;
+import org.example.enumClasses.Stare;
+import org.example.flights.Flight;
+
 import javafx.collections.FXCollections;
 import javafx.collections.ListChangeListener;
 import javafx.collections.ObservableList;
@@ -8,10 +12,6 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
-import org.example.flights.Flight;
-import org.example.enumClasses.FlightType;
-import org.example.enumClasses.Stare;
-
 import java.util.List;
 
 public class FlightFilterBar extends HBox {

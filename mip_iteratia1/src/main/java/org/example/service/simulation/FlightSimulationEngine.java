@@ -1,15 +1,15 @@
 package org.example.service.simulation;
 
+import org.example.FlightsData;
+import org.example.enumClasses.Stare;
+import org.example.flights.ComercialFlight;
+import org.example.flights.Flight;
+
 import javafx.application.Platform;
 import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.SimpleBooleanProperty;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
-import org.example.flights.ComercialFlight;
-import org.example.flights.Flight;
-import org.example.FlightsData;
-import org.example.enumClasses.Stare;
-
 import java.util.Random;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;

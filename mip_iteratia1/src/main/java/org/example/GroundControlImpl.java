@@ -1,6 +1,5 @@
 package org.example;
 
-
 import org.example.enumClasses.FlightType;
 import org.example.enumClasses.Stare;
 import org.example.flights.Flight;
